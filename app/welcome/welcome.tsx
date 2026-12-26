@@ -1,9 +1,22 @@
 import logoDark from "./logo-dark.svg";
 import logoLight from "./logo-light.svg";
+import {Navbar} from "../components/Navbar";
+import {Hero} from "../components/Hero";
+import {About} from "../components/About";
+import {Skills} from "../components/Skills";
+import {Footer} from "../components/Footer";
 
 export function Welcome() {
   return (
-    <div>hello minki</div>
+    <>
+    {/* <div>hello minki</div> */}
+    <Navbar />
+    <Hero />
+    <About />
+    <Skills />
+    <Footer />
+    
+    </>
   );
 }
 
