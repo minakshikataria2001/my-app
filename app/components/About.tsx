@@ -1,3 +1,4 @@
+import {Button} from "./Button";
 export function About() {
   return (
     <section id="about" className="py-12 px-4 border-b">
@@ -5,6 +6,7 @@ export function About() {
       <p className="mt-4">
         I am Minki. I enjoy learning new things and building websites.
       </p>
+      <Button />
     </section>
   );
 }
