@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="py-6 text-center border-t">
+    <footer className=" sticky py-4 text-center border-t">
       <p>© 2026 Minki</p>
     </footer>
   );
