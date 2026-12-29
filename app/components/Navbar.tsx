@@ -30,10 +30,10 @@ export function Navbar() {
         <div className="flex gap-4 max-[500px]:hidden">{links}</div>
         
         
-        <button className="hidden max-[500px]:block" onClick={() => setOpen(true)}>☰</button>
+        <button className="hidden  max-[500px]:block" onClick={() => setOpen(true)}>☰</button>
 
       {open && (
-        <div className="hidden max-[500px]:flex fixed top-0 right-0 h-screen w-36 flex-col gap-4 p-4 bg-white border-l">
+        <div className=" hideden max-[500px]: fixed top-0 right-0 h-screen w-36 flex flex-col gap-4 p-4 bg-white border-l">
           <button className="self-end" onClick={() => setOpen(false)}>✕</button>
           {links}
         </div>
