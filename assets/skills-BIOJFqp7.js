@@ -1,1 +1,0 @@
-import{o as e,t}from"./jsx-runtime-DgMboOdp.js";import{t as n}from"./Navbar-DBOBbhlI.js";import{t as r}from"./Skills-BuzCMQmr.js";var i=t(),a=e(function(){return i.jsxs(`div`,{children:[i.jsx(n,{}),i.jsx(r,{})]})});export{a as default};
