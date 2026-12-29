@@ -9,11 +9,10 @@ import {Footer} from "../components/Footer";
 export function Welcome() {
   return (
     <>
-    {/* <div>hello minki</div> */}
+    
     <Navbar />
     <Hero />
-    <About />
-    <Skills />
+
     <Footer />
     
     </>
